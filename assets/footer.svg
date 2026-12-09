@@ -2,14 +2,14 @@
 <defs>
 
 <clipPath id="c"><rect width="960" height="190" rx="20"/></clipPath>
-<radialGradient id="g" cx="0.5" cy="1.2" r="0.8"><stop offset="0" stop-color="#F97316" stop-opacity="0.35"/><stop offset="1" stop-color="#F97316" stop-opacity="0"/></radialGradient>
-<linearGradient id="w1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F97316" stop-opacity="0.30"/><stop offset="1" stop-color="#C2410C" stop-opacity="0.05"/></linearGradient>
-<linearGradient id="w2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FDBA74" stop-opacity="0.16"/><stop offset="1" stop-color="#F97316" stop-opacity="0.02"/></linearGradient>
+<radialGradient id="g" cx="0.5" cy="1.2" r="0.8"><stop offset="0" stop-color="#B4532A" stop-opacity="0.35"/><stop offset="1" stop-color="#B4532A" stop-opacity="0"/></radialGradient>
+<linearGradient id="w1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B4532A" stop-opacity="0.30"/><stop offset="1" stop-color="#943F1B" stop-opacity="0.05"/></linearGradient>
+<linearGradient id="w2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#D98A66" stop-opacity="0.16"/><stop offset="1" stop-color="#B4532A" stop-opacity="0.02"/></linearGradient>
 <linearGradient id="shine" gradientUnits="userSpaceOnUse" x1="230" y1="0" x2="400" y2="0">
-  <stop offset="0" stop-color="#FDBA74"/><stop offset="0.5" stop-color="#fff"/><stop offset="1" stop-color="#FDBA74"/>
+  <stop offset="0" stop-color="#D98A66"/><stop offset="0.5" stop-color="#fff"/><stop offset="1" stop-color="#D98A66"/>
   <animateTransform attributeName="gradientTransform" type="translate" from="-260 0" to="520 0" dur="5s" repeatCount="indefinite"/>
 </linearGradient>
-<linearGradient id="line" x1="0" x2="1"><stop offset="0" stop-color="#F97316" stop-opacity="0"/><stop offset="0.5" stop-color="#F97316"/><stop offset="1" stop-color="#F97316" stop-opacity="0"/></linearGradient>
+<linearGradient id="line" x1="0" x2="1"><stop offset="0" stop-color="#B4532A" stop-opacity="0"/><stop offset="0.5" stop-color="#B4532A"/><stop offset="1" stop-color="#B4532A" stop-opacity="0"/></linearGradient>
 
 </defs>
 <g clip-path="url(#c)"><rect width="960" height="190" fill="#0B0A09"/><rect width="960" height="190" fill="url(#g)"/>
@@ -51,8 +51,8 @@
 <g><animateTransform attributeName="transform" type="translate" from="-480 0" to="0 0" dur="13s" repeatCount="indefinite"/><path d="M0,156 Q120.0,145 240.0,156 T480.0,156 T720.0,156 T960.0,156 T1200.0,156 T1440.0,156 T1680.0,156 T1920.0,156 T2160.0,156 T2400.0,156 L2400.0,190 L0,190 Z" fill="url(#w1)"/></g>
 </g>
 <rect x="300" y="38" width="360" height="1.5" fill="url(#line)"/>
-<g transform="translate(480.0 38)"><path d="M0,-1 C0.1,-0.25 0.25,-0.1 1,0 C0.25,0.1 0.1,0.25 0,1 C-0.1,0.25 -0.25,0.1 -1,0 C-0.25,-0.1 -0.1,-0.25 0,-1Z" fill="#F97316" transform="scale(6)"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="10s" repeatCount="indefinite" additive="sum"/></path></g>
+<g transform="translate(480.0 38)"><path d="M0,-1 C0.1,-0.25 0.25,-0.1 1,0 C0.25,0.1 0.1,0.25 0,1 C-0.1,0.25 -0.25,0.1 -1,0 C-0.25,-0.1 -0.1,-0.25 0,-1Z" fill="#B4532A" transform="scale(6)"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="10s" repeatCount="indefinite" additive="sum"/></path></g>
 <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.2s" dur="1s" fill="freeze"/><text x="480.0" y="86" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-style="italic" fill="url(#shine)">Great software isn’t just written. It’s engineered.</text></g>
-<text x="480.0" y="124" text-anchor="middle" font-family="'SFMono-Regular', 'Fira Code', Consolas, 'Liberation Mono', monospace" font-size="11.5" letter-spacing="3.2" fill="#78716C">DESIGNED &amp; BUILT IN ADDIS ABABA</text>
+<text x="480.0" y="124" text-anchor="middle" font-family="'SFMono-Regular', 'Fira Code', Consolas, 'Liberation Mono', monospace" font-size="11.5" letter-spacing="3.2" fill="#6F6A63">DESIGNED &amp; BUILT IN ADDIS ABABA</text>
 <rect x="0.5" y="0.5" width="959" height="189" rx="19.5" fill="none" stroke="#292524"/>
 </svg>

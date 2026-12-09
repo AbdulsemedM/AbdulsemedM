@@ -2,16 +2,16 @@
 <defs>
 
 <clipPath id="c"><rect width="960" height="64" rx="14"/></clipPath>
-<linearGradient id="scan" x1="0" x2="1"><stop offset="0" stop-color="#F97316" stop-opacity="0"/><stop offset="0.5" stop-color="#F97316"/><stop offset="1" stop-color="#F97316" stop-opacity="0"/></linearGradient>
-<radialGradient id="g" cx="0" cy="0.5" r="0.8"><stop offset="0" stop-color="#F97316" stop-opacity="0.16"/><stop offset="1" stop-color="#F97316" stop-opacity="0"/></radialGradient>
+<linearGradient id="scan" x1="0" x2="1"><stop offset="0" stop-color="#B4532A" stop-opacity="0"/><stop offset="0.5" stop-color="#B4532A"/><stop offset="1" stop-color="#B4532A" stop-opacity="0"/></linearGradient>
+<radialGradient id="g" cx="0" cy="0.5" r="0.8"><stop offset="0" stop-color="#B4532A" stop-opacity="0.16"/><stop offset="1" stop-color="#B4532A" stop-opacity="0"/></radialGradient>
 
 </defs>
 <g clip-path="url(#c)"><rect width="960" height="64" fill="#0B0A09"/><rect width="960" height="64" fill="url(#g)"/>
 <rect x="-200" y="62" width="220" height="2" fill="url(#scan)"><animate attributeName="x" values="-220;960" dur="4.2s" repeatCount="indefinite"/></rect></g>
-<circle cx="30" cy="32" r="5.5" fill="#F97316"><animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/></circle><circle cx="50" cy="32" r="5.5" fill="#3A3430"/><circle cx="70" cy="32" r="5.5" fill="#3A3430"/>
-<text x="104" y="38" font-family="'SFMono-Regular', 'Fira Code', Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="700" fill="#F97316">07</text>
-<text x="138" y="40" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#F5F5F4" letter-spacing="-0.4">Recognition</text>
-<text x="932" y="37" text-anchor="end" font-family="'SFMono-Regular', 'Fira Code', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#78716C">~/recognition</text>
-<g transform="translate(811.3 32) scale(5)"><path d="M0,-1 C0.1,-0.25 0.25,-0.1 1,0 C0.25,0.1 0.1,0.25 0,1 C-0.1,0.25 -0.25,0.1 -1,0 C-0.25,-0.1 -0.1,-0.25 0,-1Z" fill="#F97316"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite"/></path></g>
+<circle cx="30" cy="32" r="5.5" fill="#B4532A"><animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/></circle><circle cx="50" cy="32" r="5.5" fill="#3A3430"/><circle cx="70" cy="32" r="5.5" fill="#3A3430"/>
+<text x="104" y="38" font-family="'SFMono-Regular', 'Fira Code', Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="700" fill="#B4532A">07</text>
+<text x="138" y="40" font-family="'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#EDE9E3" letter-spacing="-0.4">Recognition</text>
+<text x="932" y="37" text-anchor="end" font-family="'SFMono-Regular', 'Fira Code', Consolas, 'Liberation Mono', monospace" font-size="13" fill="#6F6A63">~/recognition</text>
+<g transform="translate(811.3 32) scale(5)"><path d="M0,-1 C0.1,-0.25 0.25,-0.1 1,0 C0.25,0.1 0.1,0.25 0,1 C-0.1,0.25 -0.25,0.1 -1,0 C-0.25,-0.1 -0.1,-0.25 0,-1Z" fill="#B4532A"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite"/></path></g>
 <rect x="0.5" y="0.5" width="959" height="63" rx="13.5" fill="none" stroke="#292524"/>
 </svg>
