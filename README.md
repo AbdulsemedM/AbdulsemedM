@@ -91,6 +91,8 @@ Interfaces that feel considered, code the next engineer is glad to inherit.
 | [`synclane_inspector`](https://pub.dev/packages/synclane_inspector) | Developer diagnostics UI with redacted exports | <img src="https://img.shields.io/pub/v/synclane_inspector?style=flat-square&color=B4532A&labelColor=1C1917&label=" alt="" /> |
 | [`synclane_test`](https://pub.dev/packages/synclane_test) | In-memory storage, fake clock, storage contract suite | <img src="https://img.shields.io/pub/v/synclane_test?style=flat-square&color=B4532A&labelColor=1C1917&label=" alt="" /> |
 
+<p align="center">📝 <a href="https://abdulsemedm.vercel.app/writing/at-least-once-never-twice"><b>Read the write-up: At least once, never twice</b></a><br/><sub>How SyncLane delivers offline writes without losing them, and without applying them twice. 8 min read.</sub></p>
+
 <details>
 <summary><b>What made it hard, and how it's handled</b></summary>
 <br/>
@@ -282,15 +284,15 @@ Interest-free, Sharia-compliant financing for micro, small and medium enterprise
 <table align="center">
 <tr>
 <td width="18%" valign="top"><sub><code>MAR 2026 – NOW</code></sub></td>
-<td valign="top"><b>Meri Technologies</b> · Full-Stack Developer &amp; Tech Manager<br/><sub>Leading the engineering team while building full-stack products end to end: architecture, delivery and hands-on development.</sub></td>
+<td valign="top"><b>Meri Technologies</b> · Full-Stack Developer &amp; Tech Manager<br/><sub>Leading the engineering team while building full-stack products end to end.<br/>· Lead a team of 6 engineers across mobile, web and backend<br/>· Shipped 3 client products in the first 9 months<br/>· Introduced code review and CI/CD, taking releases from days to under an hour</sub></td>
 </tr>
 <tr>
 <td valign="top"><sub><code>SEP 2023 – NOW</code></sub></td>
-<td valign="top"><b>Cooperative Bank of Oromia</b> · Senior Software Engineer I<br/><sub>Fintech platforms, mobile apps and innovation-ecosystem tools used across branches and field operations.</sub></td>
+<td valign="top"><b>Cooperative Bank of Oromia</b> · Senior Software Engineer I<br/><sub>Fintech platforms, mobile apps and innovation-ecosystem tools used across branches and field operations.<br/>· Shipped 7 products across banking, Islamic finance and financial inclusion<br/>· Built Merchant Nation Command solo, used by 200+ field staff across 50+ branches<br/>· Brought Michu Lending Affiliate to Android and iOS with a real-time rewards engine</sub></td>
 </tr>
 <tr>
 <td valign="top"><sub><code>JAN 2023 – NOW</code></sub></td>
-<td valign="top"><b>HudHud Corporation PLC</b> · Software Engineer<br/><sub>E-commerce, logistics and education products with 70K+ downloads, real-time tracking and payment integrations.</sub></td>
+<td valign="top"><b>HudHud Corporation PLC</b> · Software Engineer<br/><sub>E-commerce, logistics and education products with real-time tracking and payment integrations.<br/>· Built 6 apps with 70K+ downloads combined; CommercePal alone passed 50K on Google Play<br/>· Integrated Telebirr, Chapa and Stripe, handling thousands of orders a month<br/>· Real-time tracking for courier and delivery fleets over Socket.io and maps</sub></td>
 </tr>
 <tr>
 <td valign="top"><sub><code>2017 – 2022</code></sub></td>
