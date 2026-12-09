@@ -257,9 +257,9 @@ def synclane_css(axis, a, b, fail, prefix):
         f"@keyframes {prefix}pk{{0%{{transform:{prop}(0);fill:{ACCENT}}}"
         f"18%{{transform:{prop}({fail}px);fill:{ACCENT}}}20%,36%{{transform:{prop}({fail}px);fill:{WARN}}}"
         f"46%,52%{{transform:{prop}(0);fill:{ACCENT}}}74%,100%{{transform:{prop}({b - a}px);fill:{ACCENT}}}}}"
-        f".{prefix}lost{{opacity:0;animation:{prefix}lost 7s infinite}}@keyframes {prefix}lost{{20%,36%{{opacity:1}}0%,18%,40%,100%{{opacity:0}}}}"
-        f".{prefix}ok{{opacity:0;animation:{prefix}ok 7s infinite}}@keyframes {prefix}ok{{74%,96%{{opacity:1}}0%,72%,100%{{opacity:0}}}}"
-        f".{prefix}idle{{animation:{prefix}idle 7s infinite}}@keyframes {prefix}idle{{20%,36%,74%,96%{{opacity:0}}0%,18%,40%,72%,100%{{opacity:1}}}}"
+        f".{prefix}lost{{opacity:0;animation:{prefix}lost 7s infinite}}@keyframes {prefix}lost{{0%,18%,38%,100%{{opacity:0}}20%,36%{{opacity:1}}}}"
+        f".{prefix}ok{{opacity:0;animation:{prefix}ok 7s infinite}}@keyframes {prefix}ok{{0%,72%,96%,100%{{opacity:0}}74%,94%{{opacity:1}}}}"
+        f".{prefix}idle{{animation:{prefix}idle 7s infinite}}@keyframes {prefix}idle{{0%,16%,40%,70%,98%,100%{{opacity:1}}18%,38%,72%,96%{{opacity:0}}}}"
         f".flow{{animation:flow 1.6s linear infinite}}@keyframes flow{{to{{stroke-dashoffset:-24}}}}"
     )
 
