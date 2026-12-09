@@ -67,7 +67,7 @@ The network drops mid-payment in the apps I ship, so I turned the fix into a lib
   <a href="https://play.google.com/store/apps/details?id=com.commercepal.commercepal"><img src="./assets/work-commercepal.svg" width="410" alt="CommercePal, HudHud Corporation. B2B and B2C e-commerce app, 50K+ downloads on Google Play." /></a>
   <a href="https://play.google.com/store/apps/details?id=com.hudhud.campus"><img src="./assets/work-hudhud-campus.svg" width="410" alt="HudHud Campus, HudHud Corporation. School platform with QR attendance, marks and fee payments." /></a>
   <a href="https://ezaac.com/"><img src="./assets/work-zakat-awqaf.svg" width="410" alt="Zakat and Awqaf, Ethiopian Zakat and Awqaf Commission. Zakat calculation and waqf endowments in 5 languages." /></a>
-  <a href="https://abbaymart.com"><img src="./assets/work-abaymart.svg" width="410" alt="AbayMart, HudHud Corporation. Shopping app with Telebirr payments, order tracking and chat." /></a>
+  <a href="https://abbaymart.com"><img src="./assets/work-abaymart.svg" width="410" alt="AbayMart, Meri Technologies. Shopping app with Telebirr payments, order tracking and chat." /></a>
   <a href="https://merchant-nation-2omx.vercel.app"><img src="./assets/work-merchant-nation.svg" width="410" alt="Merchant Nation Command, Cooperative Bank of Oromia. Field operations platform, built solo." /></a>
   <a href="https://michumizan.com/en"><img src="./assets/work-michu-mizan.svg" width="410" alt="Michu-Mizan, Cooperative Bank of Oromia. Interest-free financing for small businesses." /></a>
 </p>
@@ -78,7 +78,7 @@ The network drops mid-payment in the apps I ship, so I turned the fix into a lib
 
 **Meri Technologies** · Full-Stack Developer & Tech Manager · <sub>MAR 2026 – NOW</sub>
 - Lead a team of 6 engineers across mobile, web and backend
-- Shipped 3 client products in the first 9 months
+- Shipped AbayStock, AbayCRM and AbayMart across web and mobile
 - Introduced code review and CI/CD, taking releases from days to under an hour
 
 **Cooperative Bank of Oromia** · Senior Software Engineer I · <sub>SEP 2023 – NOW</sub>
@@ -87,7 +87,7 @@ The network drops mid-payment in the apps I ship, so I turned the fix into a lib
 - Brought Michu Lending Affiliate to Android and iOS with a real-time rewards engine
 
 **HudHud Corporation PLC** · Software Engineer · <sub>JAN 2023 – NOW</sub>
-- Built 6 apps with 70K+ downloads combined; CommercePal alone passed 50K on Google Play
+- Built 5 apps across commerce, education and logistics; CommercePal alone passed 50K downloads on Google Play
 - Integrated Telebirr, Chapa and Stripe, handling thousands of orders a month
 - Real-time tracking for courier and delivery fleets over Socket.io and maps
 

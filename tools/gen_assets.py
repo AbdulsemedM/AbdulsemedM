@@ -371,7 +371,7 @@ PROJECTS = [
     dict(slug="zakat-awqaf", title="Zakat & Awqaf", org="Ethiopian Zakat & Awqaf Commission", icon="ezac-icon.webp",
          lines=["Zakat calculation, verified causes and", "waqf endowments with transparent impact."],
          tags="FLUTTER · BLOC · PAYMENTS · MAPS", chip="5 languages", cta="ezaac.com"),
-    dict(slug="abaymart", title="AbayMart", org="HudHud Corporation", icon="abaymart-icon.webp",
+    dict(slug="abaymart", title="AbayMart", org="Meri Technologies", icon="abaymart-icon.webp",
          lines=["Shopping app with Telebirr payments,", "live order tracking and in-app chat."],
          tags="FLUTTER · FIREBASE · TELEBIRR · NODE.JS", chip="Telebirr payments", cta="abbaymart.com"),
     dict(slug="merchant-nation", title="Merchant Nation", org="Cooperative Bank of Oromia", icon=None, mono="MN",
